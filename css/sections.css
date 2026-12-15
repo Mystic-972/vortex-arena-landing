@@ -1,4 +1,3 @@
-/* 3. Bagian Halaman: Spek PC, Tarif, Menu, Galeri, Lokasi, Footer & Popup WA */
 .bagian-halaman { padding-block: 80px; background-color: var(--putih); }
 .judul-bagian { max-width: 720px; margin-inline: auto; margin-bottom: 40px; text-align: center; }
 .keterangan-bagian { margin-top: 14px; font-size: 1.0625rem; color: var(--teks-sekunder); }
@@ -9,7 +8,7 @@
   border-bottom: 1px solid var(--garis-terang);
 }
 
-/* Spesifikasi PC */
+
 .grid-spek-pc { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; max-width: 960px; margin-inline: auto; align-items: stretch; }
 .kartu-spek { border-radius: var(--sudut-besar); padding: 32px; }
 .kartu-vip { background-color: var(--hitam); color: var(--putih); border: 1px solid var(--hitam); }
@@ -25,7 +24,7 @@
 .kartu-vip .daftar-spek li { color: #e4e4e7; border-bottom-color: var(--garis-gelap); }
 .kartu-premium .daftar-spek li { color: var(--teks-sekunder); }
 
-/* Tarif & Reservasi */
+
 .wadah-reservasi { display: flex; flex-direction: column; gap: 32px; max-width: 960px; margin-inline: auto; }
 .info-reservasi { text-align: center; }
 .info-reservasi h2 { max-width: 24ch; margin-inline: auto; }
@@ -55,7 +54,7 @@
 .kartu-promo h3 { margin-bottom: 12px; }
 .daftar-promo { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; color: var(--teks-sekunder); font-size: 0.9375rem; }
 
-/* Daily Menu */
+
 .daftar-tab-menu { margin: 0 auto 28px; padding: 5px; width: fit-content; display: flex; justify-content: center; gap: 4px; background-color: var(--putih); border: 1px solid var(--garis-terang); border-radius: var(--sudut-bulat); }
 
 .tombol-tab-menu {
@@ -87,11 +86,11 @@
   to { opacity: 1; transform: translateY(0); }
 }
 
-/* Galeri */
+
 .grid-galeri { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .grid-galeri > img:hover, .grid-galeri > video:hover { transform: scale(1.03); }
 
-/* Lokasi */
+
 #lokasi { background-color: var(--abu-muda); border-top: 1px solid var(--garis-terang); }
 
 .kartu-lokasi {
@@ -126,7 +125,7 @@
 .teks-detail-lokasi h3 { font-size: 0.96875rem; font-weight: 700; margin-bottom: 4px; letter-spacing: -0.01em; }
 .teks-detail-lokasi p { font-size: 0.84375rem; color: var(--teks-sekunder); line-height: 1.45; }
 
-/* Bagian Bawah (Footer) */
+
 .kaki-web { background-color: var(--hitam); color: var(--putih); padding-block: 56px 36px; }
 .isi-kaki-web { display: flex; flex-direction: column; gap: 36px; }
 .tentang-kami-footer h3 { color: var(--putih); margin-bottom: 12px; }
@@ -136,7 +135,7 @@
 .tautan-footer a:hover { color: var(--putih); text-decoration: underline; text-underline-offset: 3px; }
 .hak-cipta { font-size: 0.875rem; color: #8c8c94; }
 
-/* Popup QR WhatsApp */
+
 .popup-whatsapp[hidden] { display: none; }
 .popup-whatsapp { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 20px; }
 .latar-gelap-popup { position: absolute; inset: 0; background-color: rgba(13, 13, 13, 0.56); backdrop-filter: blur(4px); }
