@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  // Pastikan halaman selalu mulai dari paling atas saat dibuka
+
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
 
   const kembaliKeAtas = () => {
@@ -12,13 +12,13 @@
   document.addEventListener("DOMContentLoaded", () => {
     kembaliKeAtas();
 
-    // 1. Tambah bayangan header saat halaman di-scroll
+
     const header = document.getElementById("kepala-web");
     const perbaruiHeader = () => header?.classList.toggle("sudah-scroll", scrollY > 12);
     window.addEventListener("scroll", perbaruiHeader, { passive: true });
     perbaruiHeader();
 
-    // 2. Tandai menu navbar sesuai bagian halaman yang sedang dilihat
+
     const semuaLinkMenu = [...document.querySelectorAll(".link-menu")];
     const semuaBagian = semuaLinkMenu.map((a) => document.querySelector(a.getAttribute("href"))).filter(Boolean);
 
@@ -33,7 +33,7 @@
       semuaBagian.forEach((bagian) => pengamat.observe(bagian));
     }
 
-    // 3. Ganti poster gambar pada tab Daily Menu
+
     const semuaTab = document.querySelectorAll(".tombol-tab-menu");
     const semuaPanel = document.querySelectorAll(".panel-poster-menu");
     semuaTab.forEach((tab) => tab.addEventListener("click", () => {
@@ -50,7 +50,7 @@
       });
     }));
 
-    // 4. Tampilkan popup QR WhatsApp
+
     const popup = document.getElementById("popup-whatsapp");
     if (popup) {
       const tutupPopup = () => {
@@ -75,7 +75,7 @@
       });
     }
 
-    // 5. Putar atau jeda musik latar (BGM)
+  
     const tombolMusik = document.getElementById("tombol-musik-bgm");
     const musikLatar = document.getElementById("musik-latar");
     if (tombolMusik && musikLatar) {
