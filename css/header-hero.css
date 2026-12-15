@@ -1,4 +1,3 @@
-/* 2. Bagian Atas (Header), Hero & Gambar Utama */
 .kepala-web {
   position: sticky;
   top: 0;
@@ -70,7 +69,7 @@
 .tombol-musik-header:hover { background-color: var(--abu-muda); border-color: var(--hitam); }
 .tombol-musik-header.sedang-diputar { background-color: var(--hitam); color: var(--putih); border-color: var(--hitam); }
 
-/* Bagian Hero */
+
 .bagian-hero { padding-block: 56px 72px; background-color: var(--putih); }
 .tata-letak-hero { display: flex; flex-direction: column; align-items: center; gap: 48px; }
 .teks-hero { max-width: 720px; margin-inline: auto; text-align: center; display: flex; flex-direction: column; align-items: center; }
@@ -79,7 +78,7 @@
 .deskripsi-hero { font-size: 1rem; line-height: 1.65; color: var(--teks-sekunder); max-width: 58ch; margin-bottom: 28px; }
 .grup-tombol-hero { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 
-/* Gambar Konten */
+
 .gambar-banner-hero, .gambar-pricelist, .gambar-poster-menu {
   width: 100%;
   max-width: 960px;
