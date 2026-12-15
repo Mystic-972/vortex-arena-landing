@@ -1,0 +1,108 @@
+/* 2. Bagian Atas (Header), Hero & Gambar Utama */
+.kepala-web {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  height: var(--tinggi-header);
+  background-color: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 200ms var(--transisi-halus), box-shadow 200ms var(--transisi-halus);
+}
+
+.kepala-web.sudah-scroll { border-bottom-color: var(--garis-terang); box-shadow: 0 4px 20px rgba(13, 13, 13, 0.04); }
+.isi-kepala { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.tautan-logo { display: inline-flex; align-items: center; gap: 10px; white-space: nowrap; flex-shrink: 0; }
+
+.kotak-logo {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: var(--hitam);
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.kotak-logo img {
+  width: 156%;
+  max-width: none;
+  height: auto;
+  display: block;
+}
+
+.nama-brand { font-size: 1.0625rem; font-weight: 700; letter-spacing: -0.02em; color: var(--hitam); }
+.daftar-menu { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: 22px; }
+
+.link-menu, .link-whatsapp-header {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--teks-sekunder);
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: color 160ms var(--transisi-halus);
+}
+
+.link-menu { padding-block: 6px; }
+.link-menu:hover, .link-menu.aktif, .link-whatsapp-header:hover { color: var(--hitam); }
+.tombol-kanan-header { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
+
+.tombol-musik-header {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 6px 14px;
+  border-radius: var(--sudut-bulat);
+  border: 1px solid var(--garis-tebal);
+  background-color: var(--putih);
+  color: var(--hitam);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: background-color 160ms var(--transisi-halus), color 160ms var(--transisi-halus), border-color 160ms var(--transisi-halus);
+}
+
+.tombol-musik-header:hover { background-color: var(--abu-muda); border-color: var(--hitam); }
+.tombol-musik-header.sedang-diputar { background-color: var(--hitam); color: var(--putih); border-color: var(--hitam); }
+
+/* Bagian Hero */
+.bagian-hero { padding-block: 56px 72px; background-color: var(--putih); }
+.tata-letak-hero { display: flex; flex-direction: column; align-items: center; gap: 48px; }
+.teks-hero { max-width: 720px; margin-inline: auto; text-align: center; display: flex; flex-direction: column; align-items: center; }
+.label-hero { font-size: 0.8125rem; font-weight: 600; color: var(--teks-sekunder); letter-spacing: 0.01em; margin-bottom: 16px; }
+.judul-hero { font-size: clamp(2.5rem, 5.2vw, 4rem); font-weight: 700; line-height: 1.06; letter-spacing: -0.035em; color: var(--hitam); margin-bottom: 18px; }
+.deskripsi-hero { font-size: 1rem; line-height: 1.65; color: var(--teks-sekunder); max-width: 58ch; margin-bottom: 28px; }
+.grup-tombol-hero { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+
+/* Gambar Konten */
+.gambar-banner-hero, .gambar-pricelist, .gambar-poster-menu {
+  width: 100%;
+  max-width: 960px;
+  margin-inline: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--sudut-besar);
+  border: 1px solid var(--garis-terang);
+}
+
+.gambar-pricelist, .gambar-poster-menu { max-height: 540px; }
+
+.grid-galeri > img, .grid-galeri > video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--sudut-sedang);
+  border: 1px solid var(--garis-terang);
+  background-color: var(--hitam);
+  transition: transform 280ms var(--transisi-halus);
+}
+
+.grid-galeri > video {
+  object-fit: contain;
+}

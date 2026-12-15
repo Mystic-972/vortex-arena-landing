@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vortex Arena - Cafe, Gaming Zone, E-Sports</title>
+  <meta name="description"
+    content="Pusat gaming lounge modern, spek PC hingga RTX 4060 Ti 300Hz, dan cafe Daily Menu 24 jam di Pasar Rebo, Jakarta Timur.">
+  <meta property="og:title" content="Vortex Arena - Cafe, Gaming Zone, E-Sports">
+  <meta property="og:description"
+    content="Pusat gaming lounge modern, spek PC hingga RTX 4060 Ti 300Hz, dan cafe Daily Menu 24 jam di Pasar Rebo, Jakarta Timur.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+
+  <header class="kepala-web" id="kepala-web">
+    <div class="wadah isi-kepala">
+      <a href="#beranda" class="tautan-logo">
+        <span class="kotak-logo">
+          <img src="assets/gambar/logo-vortex-arena.jpg" alt="Logo Vortex Arena">
+        </span>
+        <strong class="nama-brand">Vortex Arena</strong>
+      </a>
+
+      <nav aria-label="Navigasi Utama">
+        <ul class="daftar-menu">
+          <li><a href="#beranda" class="link-menu aktif">Arena</a></li>
+          <li><a href="#zona-gaming" class="link-menu">Zona Gaming</a></li>
+          <li><a href="#spek-pc" class="link-menu">Spek PC</a></li>
+          <li><a href="#tarif-paket" class="link-menu">Tarif Paket</a></li>
+          <li><a href="#daily-menu" class="link-menu">Daily Menu</a></li>
+          <li><a href="#galeri" class="link-menu">Galeri</a></li>
+        </ul>
+      </nav>
+
+      <div class="tombol-kanan-header">
+        <button type="button" id="tombol-musik-bgm" class="tombol-musik-header" aria-pressed="false"
+          aria-label="Putar atau jeda musik latar">Putar Musik</button>
+        <a href="#popup-whatsapp" class="link-whatsapp-header" data-buka-popup-wa="true">WhatsApp</a>
+        <a href="#tarif-paket" class="tombol tombol-hitam tombol-kecil">Tarif &amp; Reservasi</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="beranda" class="bagian-hero">
+      <div class="wadah tata-letak-hero">
+        <div class="teks-hero">
+          <p class="label-hero">Cafe | Gaming Zone | E-Sports</p>
+          <h1 class="judul-hero">Vortex Arena, Champions Are Rising.</h1>
+          <p class="deskripsi-hero">Pusat gaming lounge dan esports hub modern dengan performa PC spesifikasi tinggi,
+            monitor ultra-high refresh rate, serta koneksi internet dedicated anti-lag. Tempat terbaik untuk mabar,
+            turnamen, dan maraton gaming.</p>
+          <div class="grup-tombol-hero">
+            <a href="#zona-gaming" class="tombol tombol-hitam">Lihat Pricelist PC</a>
+            <a href="#daily-menu" class="tombol tombol-putih">Lihat Daily Menu</a>
+          </div>
+        </div>
+        <img class="gambar-banner-hero" src="assets/gambar/banner-hero-gedung.png"
+          alt="Suasana gedung Vortex Arena di malam hari">
+      </div>
+    </section>
+
+    <section id="zona-gaming" class="bagian-halaman">
+      <div class="wadah">
+        <div class="judul-bagian">
+          <h2>Zona Gaming: Pricelist dan Kategori PC</h2>
+          <p class="keterangan-bagian">Vortex Arena menyediakan dua kelas PC, yaitu VIP dan Premium. Pilihan paket jam
+            bermain dan harga ada pada gambar pricelist berikut.</p>
+        </div>
+        <img class="gambar-pricelist" src="assets/gambar/pricelist-pc-vortex.png"
+          alt="Pricelist PC Vortex Arena kelas VIP dan Premium">
+      </div>
+    </section>
+
+    <section id="spek-pc" class="bagian-halaman">
+      <div class="wadah">
+        <div class="judul-bagian">
+          <h2>Spesifikasi PC</h2>
+          <p class="keterangan-bagian">Performa hardware terjaga untuk kompetitif esports hingga sesi bermain santai.
+          </p>
+        </div>
+        <div class="grid-spek-pc">
+          <div class="kartu-spek kartu-vip">
+            <div class="kepala-kartu-spek">
+              <span class="label-kelas-spek">High Refresh · 300Hz</span>
+              <h3>Kelas VIP</h3>
+            </div>
+            <ul class="daftar-spek">
+              <li>Processor: Intel i7-12700F</li>
+              <li>Graphics: RTX 4060 Ti</li>
+              <li>RAM: 32GB DDR5</li>
+              <li>Monitor: 24 inci 300Hz</li>
+              <li>Gaming gear: Pro Gaming Chair, HyperX Headset, Razer Mouse, Ajazz Keyboard</li>
+            </ul>
+          </div>
+
+          <div class="kartu-spek kartu-premium">
+            <div class="kepala-kartu-spek">
+              <span class="label-kelas-spek">Competitive · 180Hz</span>
+              <h3>Kelas Premium</h3>
+            </div>
+            <ul class="daftar-spek">
+              <li>Processor: Intel i5-12400F</li>
+              <li>Graphics: RTX 3050</li>
+              <li>RAM: 16GB DDR4</li>
+              <li>Monitor: 24 inci 180Hz</li>
+              <li>Gaming gear: Gaming Chair, Rexus Headset, Razer Mouse, Fantech Keyboard</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tarif-paket" class="bagian-halaman">
+      <div class="wadah wadah-reservasi">
+        <div class="info-reservasi">
+          <h2>Tarif dan Ketentuan Reservasi</h2>
+          <p class="keterangan-bagian">Vortex Arena menerapkan sistem billing fleksibel untuk kelas VIP dan Premium.
+            Pengecekan slot kosong, pemilihan paket jam bermain, hingga pemesanan makanan dan minuman dapat dilakukan
+            dengan mudah dan cepat. Pengunjung disarankan melakukan konfirmasi terlebih dahulu melalui WhatsApp admin
+            sebelum datang ke lokasi.</p>
+          <div class="kotak-booking-wa">
+            <div>
+              <h3>Butuh bantuan atau ingin booking meja?</h3>
+              <p>Hubungi admin atau kasir Vortex Arena melalui WhatsApp.</p>
+            </div>
+            <a href="#popup-whatsapp" class="tombol tombol-hitam" data-buka-popup-wa="true">Hubungi WhatsApp Admin</a>
+          </div>
+        </div>
+
+        <aside class="kartu-promo" aria-label="Promo Vortex Arena">
+          <span class="label-promo">Penawaran Aktif</span>
+          <h3>Promo</h3>
+          <ul class="daftar-promo">
+            <li>Paket Begadang include Free Coffee.</li>
+            <li>Turnamen Valorant mingguan. Siapkan dan daftarkan timmu sekarang.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="daily-menu" class="bagian-halaman">
+      <div class="wadah">
+        <div class="judul-bagian">
+          <h2>Daily Menu: Food and Beverage</h2>
+          <p class="keterangan-bagian">Daftar pilihan makanan, snack, dan minuman di Vortex Arena. Pemesanan dilakukan
+            langsung ke kasir atau lewat WhatsApp setelah booking PC.</p>
+        </div>
+
+        <div class="daftar-tab-menu" role="tablist" aria-label="Kategori Menu">
+          <button type="button" id="tombol-menu-makanan" class="tombol-tab-menu aktif"
+            data-target-panel="panel-menu-makanan" role="tab" aria-selected="true"
+            aria-controls="panel-menu-makanan">Menu Makanan</button>
+          <button type="button" id="tombol-menu-minuman" class="tombol-tab-menu" data-target-panel="panel-menu-minuman"
+            role="tab" aria-selected="false" aria-controls="panel-menu-minuman">Chiller Series</button>
+          <button type="button" id="tombol-menu-kopi" class="tombol-tab-menu" data-target-panel="panel-menu-kopi"
+            role="tab" aria-selected="false" aria-controls="panel-menu-kopi">Brewed Coffee &amp; Warkop</button>
+        </div>
+
+        <div class="wadah-poster-menu">
+          <div id="panel-menu-makanan" class="panel-poster-menu aktif" role="tabpanel"
+            aria-labelledby="tombol-menu-makanan">
+            <img class="gambar-poster-menu" src="assets/gambar/menu-makanan.png"
+              alt="Poster Menu Makanan: Main Course &amp; Add-On">
+            <p class="keterangan-poster-menu">Main Course (Indomie, Nasi Telor, Beef, Chicken Katsu, Rolade) &amp;
+              Add-On.</p>
+          </div>
+          <div id="panel-menu-minuman" class="panel-poster-menu" role="tabpanel" aria-labelledby="tombol-menu-minuman"
+            hidden>
+            <img class="gambar-poster-menu" src="assets/gambar/menu-minuman-chiller.png"
+              alt="Poster Chiller Series: Chiller Corner Vortex Arena" loading="lazy">
+            <p class="keterangan-poster-menu">Chiller Corner: Floridina, Teh Pucuk, Good Day, Kopi Kenangan, Ichitan,
+              Pocari, Red Bull, dan lainnya.</p>
+          </div>
+          <div id="panel-menu-kopi" class="panel-poster-menu" role="tabpanel" aria-labelledby="tombol-menu-kopi" hidden>
+            <img class="gambar-poster-menu" src="assets/gambar/menu-kopi-warkop.png"
+              alt="Poster Menu Klasik Warkop &amp; Brewed Coffee Vortex Arena" loading="lazy">
+            <p class="keterangan-poster-menu">Klasik Warkop (Es Teh Manis, Nutrisari, Indocafe, Chocolatos, Ovaltine)
+              &amp; Brewed Coffee (Sig Mate, Pow Mate, Fun Mate, Love Mate).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeri" class="bagian-halaman">
+      <div class="wadah">
+        <div class="judul-bagian">
+          <h2>Galeri</h2>
+          <p class="keterangan-bagian">Suasana arena, deretan PC gaming, dan area cafe Vortex Arena.</p>
+        </div>
+        <div class="grid-galeri">
+          <img src="assets/gambar/galeri-setup-meja-pc.jpg" alt="Setup meja PC gaming dan peripheral di Vortex Arena"
+            loading="lazy">
+          <img src="assets/gambar/galeri-suasana-mabar.png" alt="Suasana mabar dan deretan PC gaming di Vortex Arena"
+            loading="lazy">
+          <img src="assets/gambar/galeri-detail-keyboard-mouse.png"
+            alt="Detail monitor, keyboard mekanikal RGB, dan mouse gaming" loading="lazy">
+          <img src="assets/gambar/galeri-tampak-depan-gedung.png"
+            alt="Tampak depan gedung Vortex Arena di lantai 2 atas Dalmonde" loading="lazy">
+          <img src="assets/gambar/galeri-deretan-pc-gaming.png"
+            alt="Deretan unit PC gaming, kursi gaming, dan headset RGB di Vortex Arena" loading="lazy">
+          <video controls playsinline preload="metadata" aria-label="Video suasana dan fasilitas Vortex Arena">
+            <source src="assets/video/video-suasana-vortex-arena.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section id="lokasi" class="bagian-halaman">
+      <div class="wadah">
+        <div class="kartu-lokasi">
+          <div class="info-lokasi">
+            <p class="label-lokasi">Lokasi &amp; Jam Operasional</p>
+            <h2>Vortex Arena | Cyber Cafe &mdash; Pasar Rebo, Jakarta Timur</h2>
+            <address class="alamat-lokasi">
+              Lantai 2, di atas D'Almonde, Jl. Raya Tengah No. 1, RT 9/RW 8, Gedong, Kec. Pasar Rebo, Kota Jakarta
+              Timur, DKI Jakarta 13760
+            </address>
+            <div class="tombol-aksi-lokasi">
+              <a href="https://maps.app.goo.gl/VMnuKkVSruMm8EEY8" target="_blank" rel="noopener"
+                class="tombol tombol-hitam">Buka di Google Maps</a>
+              <a href="https://www.instagram.com/vortexarena_" target="_blank" rel="noopener"
+                class="tombol tombol-putih">@vortexarena_</a>
+              <a href="#popup-whatsapp" class="tombol tombol-putih" data-buka-popup-wa="true">Chat WhatsApp Admin</a>
+            </div>
+          </div>
+
+          <div class="daftar-detail-lokasi">
+            <div class="kotak-detail-lokasi">
+              <span class="ikon-detail-lokasi" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9" />
+                  <polyline points="12 7 12 12 15 14" />
+                </svg>
+              </span>
+              <div class="teks-detail-lokasi">
+                <h3>Buka 24 Jam</h3>
+                <p>Operasional sepanjang malam setiap hari &middot; Jakarta Timur</p>
+              </div>
+            </div>
+
+            <div class="kotak-detail-lokasi">
+              <span class="ikon-detail-lokasi" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </span>
+              <div class="teks-detail-lokasi">
+                <h3>WhatsApp: +62 878-5572-0147</h3>
+                <p>Admin &amp; Kasir Vortex Arena &middot; Cek slot &amp; reservasi</p>
+              </div>
+            </div>
+
+            <div class="kotak-detail-lokasi">
+              <span class="ikon-detail-lokasi" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </span>
+              <div class="teks-detail-lokasi">
+                <h3>Patokan Lokasi</h3>
+                <p>Lantai 2, tepat di atas D'Almonde &middot; Jl. Raya Tengah No. 1, Gedong, Pasar Rebo</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="kaki-web">
+    <div class="wadah isi-kaki-web">
+      <div class="tentang-kami-footer">
+        <h3>Vortex Arena Gaming | Warnet</h3>
+        <p>Vortex Arena adalah pusat hiburan gaming lounge dan warnet modern untuk casual gamer hingga atlet esports.
+          Menghadirkan PC berperforma tinggi, monitor hingga 300Hz, internet dedicated yang stabil, serta ruang bermain
+          bersih ber-AC. Fasilitas kantin dengan aneka makanan dan minuman siap menemani maraton gaming Anda.</p>
+      </div>
+      <div class="bawah-footer">
+        <nav class="tautan-footer" aria-label="Tautan Footer">
+          <a href="#galeri">Galeri</a>
+          <a href="#lokasi">Lokasi</a>
+          <a href="https://www.instagram.com/vortexarena_" target="_blank" rel="noopener">Instagram</a>
+        </nav>
+        <p class="hak-cipta">&copy; 2026 Vortex Arena Gaming Lounge. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <audio id="musik-latar" loop preload="none">
+    <source src="assets/suara/musik-latar-lofi.mp3" type="audio/mpeg">
+  </audio>
+
+  <div id="popup-whatsapp" class="popup-whatsapp" role="dialog" aria-modal="true" aria-labelledby="judul-popup-whatsapp"
+    hidden>
+    <div class="latar-gelap-popup" data-tutup-popup-wa="true"></div>
+    <div class="kotak-popup-whatsapp">
+      <button type="button" class="tombol-tutup-x" data-tutup-popup-wa="true"
+        aria-label="Tutup popup WhatsApp">&times;</button>
+      <p class="label-popup-wa">WhatsApp Admin</p>
+      <h3 id="judul-popup-whatsapp">Scan QR WhatsApp</h3>
+      <p class="deskripsi-popup-wa">Scan kode QR ini menggunakan kamera HP atau WhatsApp untuk langsung terhubung dengan
+        admin Vortex Arena.</p>
+
+      <div class="kotak-qr-wa">
+        <img src="assets/gambar/qr-whatsapp-admin.png" alt="QR Code WhatsApp Vortex Arena (+62 878-5572-0147)">
+      </div>
+
+      <button type="button" class="tombol tombol-hitam tombol-tutup-popup" data-tutup-popup-wa="true">Tutup</button>
+    </div>
+  </div>
+
+</body>
+
+</html>

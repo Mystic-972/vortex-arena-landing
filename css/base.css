@@ -1,0 +1,76 @@
+/* 1. Pengaturan Dasar, Warna, Huruf & Tombol */
+:root {
+  --putih: #ffffff;
+  --abu-muda: #f7f7f8;
+  --abu-hover: #f1f1f4;
+  --hitam: #0d0d0d;
+  --teks-sekunder: #52525b;
+  --teks-redup: #71717a;
+  --garis-terang: #e4e4e7;
+  --garis-tebal: #d4d4d8;
+  --garis-gelap: rgba(255, 255, 255, 0.16);
+  --sudut-sedang: 16px;
+  --sudut-besar: 20px;
+  --sudut-bulat: 999px;
+  --lebar-maksimal: 1160px;
+  --tinggi-header: 76px;
+  --transisi-halus: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; font-size: 16px; }
+
+body {
+  margin: 0;
+  min-width: 1024px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--hitam);
+  background-color: var(--putih);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; }
+p { margin: 0; }
+:focus-visible { outline: 2px solid var(--hitam); outline-offset: 3px; }
+.kotak-booking-wa :focus-visible, .kartu-vip :focus-visible, .kaki-web :focus-visible { outline-color: var(--putih); }
+
+.wadah { width: 100%; max-width: var(--lebar-maksimal); margin-inline: auto; padding-inline: 24px; }
+section[id] { scroll-margin-top: calc(var(--tinggi-header) + 16px); }
+
+h1, h2, h3 {
+  margin: 0;
+  color: var(--hitam);
+  letter-spacing: -0.03em;
+  line-height: 1.14;
+  text-wrap: balance;
+}
+
+h2 { font-size: clamp(1.85rem, 3vw, 2.5rem); font-weight: 700; }
+h3 { font-size: 1.25rem; font-weight: 700; }
+
+.tombol {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 24px;
+  border-radius: var(--sudut-bulat);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background-color 180ms var(--transisi-halus), color 180ms var(--transisi-halus), border-color 180ms var(--transisi-halus), transform 180ms var(--transisi-halus);
+}
+
+.tombol-kecil { min-height: 40px; padding: 8px 18px; font-size: 0.875rem; }
+.tombol-hitam { background-color: var(--hitam); color: var(--putih); }
+.tombol-hitam:hover { background-color: #27272a; transform: translateY(-1px); }
+.tombol-putih { background-color: var(--putih); color: var(--hitam); border-color: var(--garis-tebal); }
+.tombol-putih:hover { background-color: var(--abu-muda); border-color: var(--hitam); transform: translateY(-1px); }
